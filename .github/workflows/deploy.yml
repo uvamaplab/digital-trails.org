@@ -20,6 +20,9 @@ jobs:
   build_and_deploy:
     runs-on: ubuntu-latest
     name: Build and Deploy
+    # The deployment token is a secret of the environment `release`, which only
+    # runs on main may use, so a workflow on any other branch cannot read it.
+    environment: release
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4
