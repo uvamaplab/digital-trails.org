@@ -1,4 +1,11 @@
 {
+    "routes": [
+        {
+            "route": "/privacy*",
+            "redirect": "https://uvamaplab.com/privacy",
+            "statusCode": 301
+        }
+    ],
     "mimeTypes": {
         ".html": "text/html",
         ".json": "application/json"
